@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>高雄市補習教學人員職業工會｜會員福利</title>
+<style>
+:root{
+  --bg:#f6f4ef;--card:#ffffff;--text:#1f2933;--muted:#52606d;--line:#e0dcd2;
+  --brand:#1d4e89;--brand-text:#ffffff;--accent:#b4531a;--soft:#e8f0fa;--warn:#fff4e0;--warn-line:#e0a04a;--ok:#e3f4e7;--ok-text:#1b6b34;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#14181d;--card:#1d242c;--text:#eef1f4;--muted:#aab4bf;--line:#33404d;--brand:#6fa8ee;--brand-text:#0d1620;--accent:#f0a06a;--soft:#1f2f45;--warn:#3a2d17;--warn-line:#b9852f;--ok:#17331f;--ok-text:#7fd699}
+}
+:root[data-theme="dark"]{--bg:#14181d;--card:#1d242c;--text:#eef1f4;--muted:#aab4bf;--line:#33404d;--brand:#6fa8ee;--brand-text:#0d1620;--accent:#f0a06a;--soft:#1f2f45;--warn:#3a2d17;--warn-line:#b9852f;--ok:#17331f;--ok-text:#7fd699}
+html{height:100%;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;min-height:100%;background:var(--bg);color:var(--text);font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;font-size:18px;line-height:1.75}
+a{color:var(--brand)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 18px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--card);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--card);z-index:21}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0}
+.logo{font-weight:700;font-size:1.1rem;color:var(--brand);text-decoration:none}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{padding:6px 12px;border-radius:8px;text-decoration:none;color:var(--text);font-size:.95rem}
+nav a:hover{background:var(--soft)}
+@media(max-width:700px){nav{display:none}}
+.hero{background:var(--brand);color:var(--brand-text);padding:44px 0 40px}
+.hero h1{margin:0 0 8px;font-size:clamp(1.6rem,5vw,2.3rem);line-height:1.3}
+.hero p{margin:0;font-size:1.1rem;opacity:.95}
+.status{margin-top:20px;display:inline-block;background:var(--card);color:var(--text);padding:10px 16px;border-radius:12px;font-weight:600}
+.status b{color:var(--accent)}
+section{padding:34px 0}
+h2{font-size:1.5rem;margin:0 0 16px;padding-left:12px;border-left:6px solid var(--accent)}
+.notice{background:var(--warn);border:2px solid var(--warn-line);border-radius:12px;padding:14px 16px;margin-bottom:20px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media(max-width:700px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column}
+.card h3{margin:0 0 6px;font-size:1.25rem}
+.tag{display:inline-block;font-size:.85rem;font-weight:600;padding:2px 10px;border-radius:999px;background:var(--soft);color:var(--brand);margin-bottom:8px;align-self:flex-start}
+.tag.sea{background:var(--warn);color:var(--accent)}
+.amount{font-size:1.15rem;font-weight:700;color:var(--accent);margin:2px 0 8px}
+.label{font-weight:700;color:var(--muted);font-size:.95rem;margin-top:8px}
+.card p{margin:2px 0 4px;font-size:1rem}
+.card ol{margin:2px 0 14px;padding-left:1.4em;font-size:1rem}
+.btn{margin-top:auto;display:block;text-align:center;background:var(--brand);color:var(--brand-text);text-decoration:none;font-weight:700;padding:12px 16px;border-radius:10px;min-height:48px}
+.btn:hover{filter:brightness(1.1)}
+.btn.alt{background:transparent;color:var(--brand);border:2px solid var(--brand)}
+.state{font-size:.9rem;font-weight:700;margin:0 0 10px;padding:4px 10px;border-radius:8px;align-self:flex-start}
+.state.open{background:var(--ok);color:var(--ok-text)}
+.state.closed{background:var(--soft);color:var(--muted)}
+ol.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:12px}
+ol.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px 14px 60px;position:relative}
+ol.steps li::before{content:counter(s);position:absolute;left:14px;top:14px;width:34px;height:34px;border-radius:50%;background:var(--accent);color:#fff;font-weight:700;display:grid;place-items:center}
+.contact{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.contact p{margin:6px 0}
+.contact .btn{display:inline-block;margin-top:10px;padding:10px 20px}
+footer{padding:26px 0;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line);text-align:center}
+.todo{background:var(--warn);padding:0 4px;border-radius:4px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#top">高雄市補習教學人員職業工會</a>
+    <nav>
+      <a href="#benefits">福利項目</a>
+      <a href="#insurance">團體保險</a>
+      <a href="#contact">聯絡我們</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <h1>會員福利申請書下載</h1>
+    </div>
+  </div>
+
+  <section id="benefits">
+    <div class="wrap">
+      <h2>福利項目與申請書</h2>
+      <div class="grid">
+
+        <article class="card" data-month="9">
+          <span class="tag sea">每年 9 月受理</span>
+          <h3>會員子女獎學金</h3>
+          <div class="amount">金額：$2,000</div>
+          <div class="label">申請資格</div>
+          <p>入會滿一年，子女就讀大專（學）、高中（職）學校，全學年學業成績平均 85 分以上、操行（德育）成績平均 85 分以上者。</p>
+          <div class="label">應備文件</div>
+          <ol>
+            <li>申請書乙份。</li>
+            <li>子女戶口名簿（戶籍謄本）影本乙份。</li>
+            <li>會員身分證（正反面）、存摺影本乙份（現場申請不需提供存摺）。</li>
+            <li>會員子女學年度上、下學期成績單正本。</li>
+          </ol>
+          <a class="btn" target="_blank" rel="noopener" href="https://drive.google.com/file/d/1cQEg0kdeR0rNTEn23NKPXyojvSSah9Ql/view?usp=sharing">下載申請書</a>
+        </article>
+
+        <article class="card" data-month="9">
+          <span class="tag sea">每年 9 月受理</span>
+          <h3>重陽敬老津貼</h3>
+          <div class="amount">金額：$1,500</div>
+          <div class="label">申請資格</div>
+          <p>入會滿一年，父母親或養父母年齡滿八十五歲。</p>
+          <div class="label">應備文件</div>
+          <ol>
+            <li>申請書乙份。</li>
+            <li>會員身分證（正反面）、存摺影本乙份（現場申請不需提供存摺）。</li>
+            <li>父、母親戶籍謄本乙份（如會員申報養父、母者，須附上登載認養紀錄之戶籍謄本正本為憑）。</li>
+          </ol>
+          <a class="btn" target="_blank" rel="noopener" href="https://drive.google.com/file/d/1L6qT1gF0CIF_1gPBRt7hIUd51L8fhYJo/view?usp=sharing">下載申請書</a>
+        </article>
+
+        <article class="card">
+          <span class="tag">隨時受理</span>
+          <h3>生育津貼</h3>
+          <div class="amount">會員生育 $1,000／配偶生育 $500</div>
+          <div class="label">申請資格</div>
+          <p>入會滿一年，於生產日起二個月內提出申請。</p>
+          <div class="label">應備文件</div>
+          <ol>
+            <li>申請書乙份。</li>
+            <li>會員本人身分證影本乙份。</li>
+            <li>會員存摺影本乙份（現場申請不需提供存摺）。</li>
+            <li>出生證明影本乙份。</li>
+          </ol>
+          <a class="btn" target="_blank" rel="noopener" href="https://drive.google.com/file/d/19_ewFv7IhbQXSyHjo8ijUcqre8y5Z4M9/view?usp=sharing">下載申請書</a>
+        </article>
+
+        <article class="card">
+          <span class="tag">隨時受理</span>
+          <h3>結婚禮金</h3>
+          <div class="amount">金額：$1,600</div>
+          <div class="label">申請資格</div>
+          <p>入會滿一年，其本人結婚，於結婚登記日起一個月內提出申請，本禮金申請以一次為限。</p>
+          <div class="label">應備文件</div>
+          <ol>
+            <li>申請書乙份。</li>
+            <li>會員戶口名簿影本乙份（需有登載配偶欄位，記事勿省略）。</li>
+            <li>會員存摺影本乙份（現場申請不需提供存摺）。</li>
+          </ol>
+          <a class="btn" target="_blank" rel="noopener" href="https://drive.google.com/file/d/1kIAsR_AJ8xgagl6vKVEc0KqRPJE73BzS/view?usp=sharing">下載申請書</a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="insurance">
+    <div class="wrap">
+      <h2>團體保險理賠申請書</h2>
+      <div class="notice"><strong>⚠ 請先確認「事故發生日」再下載。</strong><br>事故日在 115 年 7 月 1 日（含）以前，請下載左邊表單；事故日在 115 年 7 月 2 日（含）以後，請下載右邊表單。下載錯誤的表單可能無法受理。</div>
+      <div class="grid">
+        <article class="card">
+          <span class="tag sea">事故日期：115/07/01 以前</span>
+          <h3>團保理賠申請書（115.07.01 前）</h3>
+          <p style="margin-bottom:14px">適用於 115 年 7 月 1 日（含）以前發生之事故。</p>
+          <a class="btn alt" target="_blank" rel="noopener" href="https://drive.google.com/file/d/1rjMFSISwNp2Q5Oa0KHHhf7cZ1Bxfw_CS/view?usp=sharing">下載 115.07.01 前申請書</a>
+        </article>
+        <article class="card">
+          <span class="tag">事故日期：115/07/02 以後</span>
+          <h3>團保理賠申請書（115.07.02 後）</h3>
+          <p style="margin-bottom:14px">適用於 115 年 7 月 2 日（含）以後發生之事故。</p>
+          <a class="btn" target="_blank" rel="noopener" href="https://drive.google.com/file/d/1If4M2p2cByCBOuTRMTGQtNoWKCGJtDWF/view?usp=sharing">下載 115.07.02 後申請書</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <h2>聯絡我們</h2>
+      <div class="contact">
+        <p><strong>高雄市補習教學人員職業工會</strong></p>
+        <p>📍 地址：802 高雄市苓雅區四維四路 216 號 4 樓之 1</p>
+        <p>📞 電話：<a href="tel:0726930003" id="tel">07-2693003</a></p>
+        <p>🕘 辦公時間：<br>星期一至星期五　上午 08:45～12:00；下午 13:30～17:00</p>
+        <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E8%8B%93%E9%9B%85%E5%8D%80%E5%9B%9B%E7%B6%AD%E5%9B%9B%E8%B7%AF216%E8%99%9F">在 Google 地圖開啟</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">© 高雄市補習教學人員職業工會｜申請書含個人資料，請妥善保管。</div></footer>
+
+<script>
+(function(){
+  document.getElementById('tel').setAttribute('href','tel:072693003');
+  var m=new Date().getMonth()+1;
+  var open=(m===9);
+  document.querySelectorAll('[data-month]').forEach(function(c){
+    var s=document.createElement('div');
+    s.className='state '+(open?'open':'closed');
+    s.textContent=open?'✔ 目前受理中':'目前非受理期間，下次受理：9 月';
+    c.insertBefore(s,c.querySelector('.btn'));
+  });
+})();
+</script>
+</body>
+</html>
